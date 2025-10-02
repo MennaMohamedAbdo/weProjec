@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "685466875749",
+    "project_id": "weproject-949ca",
+    "storage_bucket": "weproject-949ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685466875749:android:5d7f0b339f5113bc14d38c",
+        "android_client_info": {
+          "package_name": "com.example.we_grad_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW5yrrClX4-Nq6K_jhwZLuEBsmMWvYQTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
